@@ -1,6 +1,6 @@
 ---
 name: sigmaos-vscode-maintenance
-description: Maintain SigmaOS-vscode (sigmaos): VS Code-compatible editor launcher — picks code/codium/vscodium/code-oss.
+description: "Maintain SigmaOS-vscode (sigmaos): VS Code-compatible editor launcher — picks code/codium/vscodium/code-oss."
 ---
 
 # SigmaOS-vscode Maintenance & Parity Skill
