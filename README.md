@@ -7,6 +7,17 @@
 - **Tests:** `tests/` present
 - **Provides:** `vscode_launcher`
 
+## CLI
+
+```
+sigmaos-vscode — SigmaOS VS Code-compatible editor launcher
+
+Usage: sigmaos-vscode [editor-args...]
+
+Candidates (first available wins): code, codium, vscodium, code-oss
+Set SIGMAOS_VSCODE_APPS="app1:app2" to override.
+```
+
 ## Next milestone
 
 desktop integration
