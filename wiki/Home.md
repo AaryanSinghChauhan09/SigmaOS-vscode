@@ -4,7 +4,7 @@ VS Code-compatible editor launcher — picks code/codium/vscodium/code-oss.
 
 ## Overview
 
-`SigmaOS-vscode` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-vscode` — VS Code-compatible editor launcher — picks code/codium/vscodium/code-oss. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
