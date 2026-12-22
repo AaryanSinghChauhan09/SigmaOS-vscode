@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  vscode_launcher
+- Provides:  `vscode_launcher`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
