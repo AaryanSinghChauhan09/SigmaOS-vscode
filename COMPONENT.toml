@@ -8,6 +8,7 @@ kind = "cli_tool"
 version = "1.0.0"
 format = "source"
 id = "sigmaos-vscode"
+language = "shell"
 license = "GPL-3.0-or-later"
 description = "VS Code-compatible editor launcher — picks code/codium/vscodium/code-oss."
 
